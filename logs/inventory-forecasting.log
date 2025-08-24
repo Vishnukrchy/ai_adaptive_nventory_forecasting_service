@@ -1,0 +1,329 @@
+2025-07-23 16:55:53.720 [main] INFO  [] c.i.AdaptiveInventoryForecastingApplication - Starting AdaptiveInventoryForecastingApplication using Java 23.0.2 with PID 14364 (C:\Users\VISHNU\Desktop\Study Material\SpringFramworks\Project\adaptive_inventory_forecasting\target\classes started by VISHNU in C:\Users\VISHNU\Desktop\Study Material\SpringFramworks\Project\adaptive_inventory_forecasting)
+2025-07-23 16:55:53.723 [main] DEBUG [] c.i.AdaptiveInventoryForecastingApplication - Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-07-23 16:55:53.727 [main] INFO  [] c.i.AdaptiveInventoryForecastingApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-23 16:55:55.501 [main] INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-23 16:55:55.543 [main] INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 22 ms. Found 0 JPA repository interfaces.
+2025-07-23 16:55:56.836 [main] INFO  [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-23 16:55:56.862 [main] INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-23 16:55:56.862 [main] INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-07-23 16:55:56.948 [main] INFO  [] o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-07-23 16:55:56.948 [main] INFO  [] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3065 ms
+2025-07-23 16:55:57.344 [main] INFO  [] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-23 16:55:57.498 [main] INFO  [] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.18.Final
+2025-07-23 16:55:57.575 [main] INFO  [] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-07-23 16:55:58.210 [main] INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-23 16:55:58.278 [main] INFO  [] com.zaxxer.hikari.HikariDataSource - InventoryHikariCP - Starting...
+2025-07-23 16:55:59.251 [main] INFO  [] com.zaxxer.hikari.pool.HikariPool - InventoryHikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@5c33008f
+2025-07-23 16:55:59.253 [main] INFO  [] com.zaxxer.hikari.HikariDataSource - InventoryHikariCP - Start completed.
+2025-07-23 16:55:59.394 [main] WARN  [] org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-07-23 16:55:59.396 [main] WARN  [] org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-07-23 16:55:59.447 [main] INFO  [] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (InventoryHikariCP)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-23 16:56:00.029 [main] INFO  [] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-23 16:56:00.040 [main] INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-23 16:56:00.143 [main] WARN  [] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-23 16:56:01.156 [main] WARN  [] o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 960f49b3-4834-4dcd-8684-a6e96b770c74
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-07-23 16:56:01.174 [main] INFO  [] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-07-23 16:56:01.430 [main] DEBUG [] o.s.s.web.DefaultSecurityFilterChain - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CsrfFilter, LogoutFilter, UsernamePasswordAuthenticationFilter, DefaultResourcesFilter, DefaultLoginPageGeneratingFilter, DefaultLogoutPageGeneratingFilter, BasicAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter
+2025-07-23 16:56:01.565 [main] INFO  [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-07-23 16:56:01.580 [main] INFO  [] c.i.AdaptiveInventoryForecastingApplication - Started AdaptiveInventoryForecastingApplication in 9.382 seconds (process running for 10.917)
+2025-07-23 17:10:13.034 [InventoryHikariCP:housekeeper] WARN  [] com.zaxxer.hikari.pool.HikariPool - InventoryHikariCP - Thread starvation or clock leap detected (housekeeper delta=3m13s505ms146µs400ns).
+2025-07-23 17:31:58.234 [SpringApplicationShutdownHook] INFO  [] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-23 17:31:58.361 [tomcat-shutdown] INFO  [] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-07-23 17:31:58.458 [SpringApplicationShutdownHook] INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-23 17:31:58.516 [SpringApplicationShutdownHook] INFO  [] com.zaxxer.hikari.HikariDataSource - InventoryHikariCP - Shutdown initiated...
+2025-07-23 17:31:58.570 [SpringApplicationShutdownHook] INFO  [] com.zaxxer.hikari.HikariDataSource - InventoryHikariCP - Shutdown completed.
+2025-07-23 18:23:20.713 [main] INFO  [] c.i.AdaptiveInventoryForecastingApplication - Starting AdaptiveInventoryForecastingApplication using Java 23.0.2 with PID 20400 (C:\Users\VISHNU\Desktop\Study Material\SpringFramworks\Project\adaptive_inventory_forecasting\target\classes started by VISHNU in C:\Users\VISHNU\Desktop\Study Material\SpringFramworks\Project\adaptive_inventory_forecasting)
+2025-07-23 18:23:20.716 [main] DEBUG [] c.i.AdaptiveInventoryForecastingApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-07-23 18:23:20.724 [main] INFO  [] c.i.AdaptiveInventoryForecastingApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-23 18:23:25.534 [main] INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-23 18:23:25.585 [main] INFO  [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 33 ms. Found 0 JPA repository interfaces.
+2025-07-23 18:23:28.592 [main] INFO  [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-07-23 18:23:28.611 [main] INFO  [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-23 18:23:28.616 [main] INFO  [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-07-23 18:23:28.782 [main] INFO  [] o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-07-23 18:23:28.784 [main] INFO  [] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 7779 ms
+2025-07-23 18:23:29.772 [main] INFO  [] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-23 18:23:29.984 [main] INFO  [] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-07-23 18:23:30.103 [main] INFO  [] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-07-23 18:23:31.107 [main] INFO  [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-23 18:23:31.211 [main] INFO  [] com.zaxxer.hikari.HikariDataSource - InventoryHikariCP - Starting...
+2025-07-23 18:23:32.458 [main] INFO  [] com.zaxxer.hikari.pool.HikariPool - InventoryHikariCP - Added connection com.mysql.cj.jdbc.ConnectionImpl@2e8986b6
+2025-07-23 18:23:32.461 [main] INFO  [] com.zaxxer.hikari.HikariDataSource - InventoryHikariCP - Start completed.
+2025-07-23 18:23:33.342 [main] WARN  [] org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-07-23 18:23:33.344 [main] WARN  [] org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-07-23 18:23:36.082 [main] INFO  [] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-23 18:23:36.416 [main] DEBUG [] org.hibernate.SQL - 
+    create table audit_logs (
+        id bigint not null auto_increment,
+        correlation_id varchar(36) not null,
+        details TEXT,
+        endpoint varchar(200),
+        entity_id bigint,
+        entity_type varchar(50),
+        error_message TEXT,
+        event_type varchar(50) not null,
+        execution_time_ms bigint,
+        http_method varchar(10),
+        log_level enum ('DEBUG','INFO','WARN','ERROR'),
+        new_value TEXT,
+        old_value TEXT,
+        request_ip varchar(45),
+        request_payload TEXT,
+        response_payload TEXT,
+        session_id varchar(100),
+        stack_trace TEXT,
+        status_code integer,
+        timestamp datetime(6) not null,
+        user_agent varchar(500),
+        user_id bigint,
+        username varchar(50),
+        primary key (id)
+    ) engine=InnoDB
+2025-07-23 18:23:36.860 [main] DEBUG [] org.hibernate.SQL - 
+    create table forecasts (
+        id bigint not null auto_increment,
+        accuracy_score decimal(5,2),
+        actual_demand integer,
+        algorithm_parameters varchar(500),
+        confidence_level decimal(3,2),
+        correlation_id varchar(36),
+        created_at datetime(6) not null,
+        created_by bigint,
+        days_analyzed integer,
+        forecast_date date not null,
+        forecast_method enum ('MOVING_AVERAGE','EXPONENTIAL_SMOOTHING','SEASONAL_DECOMPOSITION','LINEAR_REGRESSION','ARIMA') not null,
+        predicted_demand integer not null,
+        seasonal_adjustment decimal(5,2),
+        trend_factor decimal(5,2),
+        updated_at datetime(6),
+        product_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2025-07-23 18:23:36.958 [main] DEBUG [] org.hibernate.SQL - 
+    create table jwt_blacklist (
+        id bigint not null auto_increment,
+        blacklisted_at datetime(6) not null,
+        expiry_date datetime(6) not null,
+        ip_address varchar(45),
+        reason varchar(100),
+        token_hash varchar(64) not null,
+        user_agent varchar(500),
+        user_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2025-07-23 18:23:36.982 [main] DEBUG [] org.hibernate.SQL - 
+    create table products (
+        id bigint not null auto_increment,
+        is_active bit not null,
+        category varchar(50) not null,
+        created_at datetime(6) not null,
+        created_by bigint not null,
+        current_stock integer not null,
+        description varchar(500),
+        lead_time_days integer not null,
+        name varchar(100) not null,
+        reorder_threshold integer not null,
+        supplier_contact varchar(100),
+        supplier_name varchar(100),
+        unit_price decimal(10,2),
+        updated_at datetime(6),
+        updated_by bigint,
+        primary key (id)
+    ) engine=InnoDB
+2025-07-23 18:23:37.010 [main] DEBUG [] org.hibernate.SQL - 
+    create table purchase_orders (
+        id bigint not null auto_increment,
+        actual_arrival_date date,
+        correlation_id varchar(36),
+        created_at datetime(6) not null,
+        created_by bigint not null,
+        expected_arrival_date date not null,
+        notes varchar(500),
+        order_date date not null,
+        order_reference varchar(50),
+        quantity_ordered integer not null,
+        quantity_received integer,
+        received_by bigint,
+        status enum ('PENDING','ORDERED','SHIPPED','PARTIALLY_RECEIVED','RECEIVED','CANCELLED') not null,
+        supplier_contact varchar(100),
+        supplier_name varchar(100),
+        supplier_reference varchar(50),
+        total_cost decimal(12,2),
+        unit_cost decimal(10,2),
+        updated_at datetime(6),
+        updated_by bigint,
+        product_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2025-07-23 18:23:37.045 [main] DEBUG [] org.hibernate.SQL - 
+    create table sales (
+        id bigint not null auto_increment,
+        correlation_id varchar(36),
+        created_at datetime(6) not null,
+        created_by bigint not null,
+        customer_contact varchar(100),
+        customer_name varchar(100),
+        location varchar(100),
+        notes varchar(500),
+        order_reference varchar(50),
+        quantity integer not null,
+        sale_date date not null,
+        total_amount decimal(12,2),
+        unit_price decimal(10,2),
+        product_id bigint not null,
+        primary key (id)
+    ) engine=InnoDB
+2025-07-23 18:23:37.076 [main] DEBUG [] org.hibernate.SQL - 
+    create table users (
+        id bigint not null auto_increment,
+        is_account_non_expired bit not null,
+        is_account_non_locked bit not null,
+        created_at datetime(6) not null,
+        is_credentials_non_expired bit not null,
+        email varchar(50) not null,
+        is_enabled bit not null,
+        last_login datetime(6),
+        password varchar(120) not null,
+        role enum ('USER','ADMIN') not null,
+        updated_at datetime(6),
+        username varchar(20) not null,
+        primary key (id)
+    ) engine=InnoDB
+2025-07-23 18:23:37.113 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_audit_timestamp 
+       on audit_logs (timestamp)
+2025-07-23 18:23:37.186 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_audit_user_id 
+       on audit_logs (user_id)
+2025-07-23 18:23:37.219 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_audit_event_type 
+       on audit_logs (event_type)
+2025-07-23 18:23:37.249 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_audit_endpoint 
+       on audit_logs (endpoint)
+2025-07-23 18:23:37.326 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_audit_correlation_id 
+       on audit_logs (correlation_id)
+2025-07-23 18:23:37.391 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_audit_user_event 
+       on audit_logs (user_id, event_type)
+2025-07-23 18:23:37.426 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_audit_timestamp_event 
+       on audit_logs (timestamp, event_type)
+2025-07-23 18:23:37.463 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_forecast_product_id 
+       on forecasts (product_id)
+2025-07-23 18:23:37.500 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_forecast_forecast_date 
+       on forecasts (forecast_date)
+2025-07-23 18:23:37.557 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_forecast_created_at 
+       on forecasts (created_at)
+2025-07-23 18:23:37.584 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_forecast_product_date 
+       on forecasts (product_id, forecast_date)
+2025-07-23 18:23:37.612 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_jwt_token_hash 
+       on jwt_blacklist (token_hash)
+2025-07-23 18:23:37.657 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_jwt_expiry_date 
+       on jwt_blacklist (expiry_date)
+2025-07-23 18:23:37.678 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_jwt_user_id 
+       on jwt_blacklist (user_id)
+2025-07-23 18:23:37.700 [main] DEBUG [] org.hibernate.SQL - 
+    alter table jwt_blacklist 
+       drop index UK_lv0bn5wa6ifxx1vo3gknvtv1u
+2025-07-23 18:23:37.752 [main] DEBUG [] org.hibernate.SQL - 
+    alter table jwt_blacklist 
+       add constraint UK_lv0bn5wa6ifxx1vo3gknvtv1u unique (token_hash)
+2025-07-23 18:23:37.784 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_product_category 
+       on products (category)
+2025-07-23 18:23:37.830 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_product_current_stock 
+       on products (current_stock)
+2025-07-23 18:23:37.853 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_product_reorder_threshold 
+       on products (reorder_threshold)
+2025-07-23 18:23:37.884 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_po_product_id 
+       on purchase_orders (product_id)
+2025-07-23 18:23:37.911 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_po_order_date 
+       on purchase_orders (order_date)
+2025-07-23 18:23:37.941 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_po_status 
+       on purchase_orders (status)
+2025-07-23 18:23:38.010 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_po_expected_arrival 
+       on purchase_orders (expected_arrival_date)
+2025-07-23 18:23:38.044 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_po_product_status 
+       on purchase_orders (product_id, status)
+2025-07-23 18:23:38.077 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_sales_product_id 
+       on sales (product_id)
+2025-07-23 18:23:38.103 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_sales_sale_date 
+       on sales (sale_date)
+2025-07-23 18:23:38.149 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_sales_created_at 
+       on sales (created_at)
+2025-07-23 18:23:38.182 [main] DEBUG [] org.hibernate.SQL - 
+    create index idx_sales_product_date 
+       on sales (product_id, sale_date)
+2025-07-23 18:23:38.214 [main] DEBUG [] org.hibernate.SQL - 
+    alter table users 
+       drop index UK_6dotkott2kjsp8vw4d0m25fb7
+2025-07-23 18:23:38.220 [main] DEBUG [] org.hibernate.SQL - 
+    alter table users 
+       add constraint UK_6dotkott2kjsp8vw4d0m25fb7 unique (email)
+2025-07-23 18:23:38.286 [main] DEBUG [] org.hibernate.SQL - 
+    alter table users 
+       drop index UK_r43af9ap4edm43mmtq01oddj6
+2025-07-23 18:23:38.292 [main] DEBUG [] org.hibernate.SQL - 
+    alter table users 
+       add constraint UK_r43af9ap4edm43mmtq01oddj6 unique (username)
+2025-07-23 18:23:38.337 [main] DEBUG [] org.hibernate.SQL - 
+    alter table forecasts 
+       add constraint fk_forecast_product 
+       foreign key (product_id) 
+       references products (id)
+2025-07-23 18:23:38.593 [main] DEBUG [] org.hibernate.SQL - 
+    alter table purchase_orders 
+       add constraint fk_purchase_order_product 
+       foreign key (product_id) 
+       references products (id)
+2025-07-23 18:23:38.707 [main] DEBUG [] org.hibernate.SQL - 
+    alter table sales 
+       add constraint fk_sales_product 
+       foreign key (product_id) 
+       references products (id)
+2025-07-23 18:23:38.801 [main] INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-23 18:23:39.363 [main] WARN  [] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-23 18:23:41.746 [main] WARN  [] o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: daeb78d3-95a4-4e43-a654-7bf751c87955
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-07-23 18:23:42.746 [main] INFO  [] o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-07-23 18:23:42.913 [main] INFO  [] o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@70882cb7, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6980e66a, org.springframework.security.web.context.SecurityContextHolderFilter@97842a0, org.springframework.security.web.header.HeaderWriterFilter@7e147828, org.springframework.web.filter.CorsFilter@1988e095, org.springframework.security.web.csrf.CsrfFilter@3a8ae302, org.springframework.security.web.authentication.logout.LogoutFilter@2197990b, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@7f027735, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@5bdfae42, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@7ec63b9a, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@1e82b631, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@630a647c, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@42210d27, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4f1a4d61, org.springframework.security.web.access.ExceptionTranslationFilter@5d4a1d2c, org.springframework.security.web.access.intercept.AuthorizationFilter@6ca9f1d0]
+2025-07-23 18:23:43.704 [main] INFO  [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-07-23 18:23:43.742 [main] INFO  [] c.i.AdaptiveInventoryForecastingApplication - Started AdaptiveInventoryForecastingApplication in 24.433 seconds (process running for 26.129)
+2025-07-23 18:50:26.342 [SpringApplicationShutdownHook] INFO  [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-23 18:50:26.441 [SpringApplicationShutdownHook] INFO  [] com.zaxxer.hikari.HikariDataSource - InventoryHikariCP - Shutdown initiated...
+2025-07-23 18:50:26.462 [SpringApplicationShutdownHook] INFO  [] com.zaxxer.hikari.HikariDataSource - InventoryHikariCP - Shutdown completed.
