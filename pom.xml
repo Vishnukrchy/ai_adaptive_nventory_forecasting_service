@@ -94,6 +94,13 @@
 			<version>7.4</version>
 		</dependency>
 
+		<!-- Google Generative AI for Gemini API -->
+		<dependency>
+			<groupId>com.google.cloud</groupId>
+			<artifactId>google-cloud-aiplatform</artifactId>
+			<version>3.40.0</version>
+		</dependency>
+
 		<!-- Lombok -->
 		<dependency>
 			<groupId>org.projectlombok</groupId>

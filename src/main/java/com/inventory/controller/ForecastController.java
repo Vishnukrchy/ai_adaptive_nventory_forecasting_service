@@ -24,7 +24,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/forecasts")
 @CrossOrigin(origins = "*", maxAge = 3600)
-public class ForecastController {
+public class 2ForecastController {
 
     private static final Logger logger = LoggerFactory.getLogger(ForecastController.class);
 

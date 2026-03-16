@@ -263,7 +263,7 @@ public class ForecastService {
         double totalActual = actualSales.stream()
                 .mapToDouble(Sales::getQuantity)
                 .sum();
-
+55
         double accuracy = totalActual > 0 ? (1 - Math.abs(totalPredicted - totalActual) / totalActual) * 100 : 0;
         double errorPercentage = totalActual > 0 ? Math.abs(totalPredicted - totalActual) / totalActual * 100 : 0;
 

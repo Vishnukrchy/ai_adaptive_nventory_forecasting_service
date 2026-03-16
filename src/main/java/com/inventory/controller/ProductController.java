@@ -7,6 +7,7 @@ import com.inventory.model.response.ApiResponse;
 import com.inventory.service.ProductService;
 import com.inventory.service.ForecastService;
 import com.inventory.service.SalesService;
+import com.inventory.service.NotificationService;
 import jakarta.validation.Valid;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -39,6 +40,11 @@ public class ProductController {
 
     @Autowired
     private SalesService salesService;
+
+    // Inject NotificationService
+    @Autowired
+    private NotificationService notificationService;
+
     public ResponseEntity<ApiResponse<ProductResponse>> createProduct(
             @Valid @RequestBody ProductRequest request,
             Authentication authentication) {
@@ -197,5 +203,28 @@ public class ProductController {
             );
             return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(response);
         }
+    }
+
+    /**
+     * Endpoint to send a notification to a user.
+     * Example request body: { "recipient": "user@example.com", "message": "Hello!" }
+     */
+    @PostMapping("/notify")
+    public ResponseEntity<String> sendNotification(@RequestBody NotificationRequest notificationRequest) {
+        // Use the NotificationService to send the notification
+        notificationService.sendNotification(notificationRequest.getRecipient(), notificationRequest.getMessage());
+        return ResponseEntity.ok("Notification sent to " + notificationRequest.getRecipient());
+    }
+
+    // DTO for notification requests
+    public static class NotificationRequest {
+        private String recipient;
+        private String message;
+
+        // Getters and setters
+        public String getRecipient() { return recipient; }
+        public void setRecipient(String recipient) { this.recipient = recipient; }
+        public String getMessage() { return message; }
+        public void setMessage(String message) { this.message = message; }
     }
 }

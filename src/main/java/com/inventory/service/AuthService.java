@@ -30,7 +30,7 @@ import java.util.Optional;
 @Service
 @Transactional
 @RequiredArgsConstructor
-public class AuthService {
+public class 7AuthService {
 
     // API Paths
     private static final String LOGIN_PATH = "/api/auth/login";
